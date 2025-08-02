@@ -1,0 +1,41 @@
+@use "@angular/material" as mat;
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 0 16px;
+  margin-bottom: 16px;
+  background-color: var(--mat-sys-tertiary-container);
+  color: var(--mat-sys-on-tertiary-container);
+  height: 60px;
+  column-gap: 16px;
+  @include mat.button-toggle-overrides(
+    (
+      selected-state-background-color: var(--mat-sys-on-primary-container),
+      selected-state-text-color: var(--mat-sys-primary-container),
+    )
+  );
+}
+
+a.title {
+  font-size: 20px;
+  color: var(--mat-sys-on-tertiary-container);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: none;
+    color: var(--mat-sys-on-tertiary-container);
+  }
+
+  &:visited {
+    color: var(--mat-sys-on-tertiary-container);
+  }
+}
+
+button.icon {
+  display: flex;
+}
