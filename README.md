@@ -6,6 +6,7 @@
 
 #### Run and build the app
 
+- Install the angular client with `npm install -g @angular/cli`
 - Use `npm i` to install all dependencies.
 - Use `ng serve` to run the app for development.
 - The port can be updated by updating the `angular.json` file with:
